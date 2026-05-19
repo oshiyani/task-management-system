@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "[admin@gmail.com](mailto:admin@gmail.com)",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Employee User",
+      "email": "[employee@gmail.com](mailto:employee@gmail.com)",
+      "password": "emp123",
+      "role": "employee"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "Liv1g8RWcCo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
